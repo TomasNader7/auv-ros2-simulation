@@ -1,0 +1,14 @@
+model1_controller:
+  ros__parameters:
+    heading: [0.75, 0.025, 0.25]
+    depth: [0.26, 0.002, 0.18]  # ki was 0.012 before tuning (15.9% overshoot)
+    pitch: [1.2, 0.055, 0.28]
+    roll: [0.40, 0.015, 0.15]
+    speed: [11.0, 3.0, 0.0]
+    max_thrust: 28.0
+    max_speed: 1.5
+    max_pitch: 0.35
+    manual_thrust: 21.0
+    manual_fin: 0.30
+    timeout: 0.8
+    csv_path: ""

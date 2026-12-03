@@ -1,0 +1,91 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Cell Size: 0.25
+      Plane Cell Count: 12
+      Name: Grid
+      Enabled: true
+    - Class: rviz_default_plugins/RobotModel
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
+      Name: Model 1 V3
+      Enabled: true
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Show Arrows: false
+      Show Axes: true
+      Show Names: false
+      Marker Scale: 0.20
+
+    - Class: rviz_default_plugins/Image
+      Name: Underwater Camera
+      Enabled: true
+      Topic:
+        Value: /model1/camera/image
+        Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/LaserScan
+      Name: Sonar Range Approximation
+      Enabled: true
+      Topic:
+        Value: /model1/sonar
+        Reliability Policy: Best Effort
+      Size (Pixels): 4
+      Style: Points
+    - Class: rviz_default_plugins/Odometry
+      Name: Orientation and Odometry
+      Enabled: true
+      Topic:
+        Value: /model1/odom
+      Keep: 1
+      Shape: Axes
+    - Class: rviz_default_plugins/Path
+      Name: Planned Trajectory
+      Enabled: true
+      Color: 255; 188; 48
+      Topic:
+        Value: /model1/planned_path
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/Path
+      Name: Actual Trajectory
+      Enabled: true
+      Color: 18; 215; 220
+      Topic:
+        Value: /model1/actual_path
+    - Class: rviz_default_plugins/Marker
+      Name: Waypoints
+      Enabled: true
+      Topic:
+        Value: /model1/waypoints
+        Durability Policy: Transient Local
+  Global Options:
+    Background Color: 37; 43; 50
+    Fixed Frame: world
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 8.0
+      Focal Point: {X: 0.0, Y: 0.0, Z: 0.0}
+      Pitch: 0.40
+      Yaw: 2.50
+      Target Frame: base_link
+Window Geometry:
+  Width: 1200
+  Height: 800

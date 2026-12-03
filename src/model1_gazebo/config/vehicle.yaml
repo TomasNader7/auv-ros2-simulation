@@ -1,0 +1,40 @@
+# SI units. Preliminary engineering estimates. x forward, y port, z up.
+spawn: [0, 0, -2, 0, 0, 0]
+gravity: 9.81
+surface_z: 0.0
+density: 1025.0
+volume: 0.02220
+hull_radius: 0.09
+center_of_gravity: [0, 0, -0.008]
+buoyancy_center: [0, 0, 0.002]
+current: [0, 0, 0]
+fin_area: 0.0045
+lift_slope: 3.3
+profile_drag: 0.03
+induced_drag: 0.12
+stall_angle: 0.26
+fin_effort: 2.0
+fin_rate: 2.0
+fin_gains: [8.0, 0.0, 0.35]
+propeller_diameter: 0.089
+thrust_coefficient: 0.15
+max_thrust: 28.0
+hydrodynamics:
+  xU: -2.0
+  yV: -10.0
+  zW: -10.0
+  kP: -0.08
+  mQ: -1.5
+  nR: -1.5
+  xUabsU: -8.0
+  yVabsV: -55.0
+  zWabsW: -55.0
+  kPabsP: -0.12
+  mQabsQ: -5.0
+  nRabsR: -5.0
+  xDotU: -1.2
+  yDotV: -8.0
+  zDotW: -8.0
+  kDotP: -0.02
+  mDotQ: -0.7
+  nDotR: -0.7

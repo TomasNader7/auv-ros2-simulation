@@ -1,0 +1,382 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="model1_v3_remus">
+  <!-- Preliminary CAD-based inertials and actuator limits. SI units. -->
+  <link name="base_link">
+    <inertial>
+      <mass value="22" />
+      <inertia ixx=".09" iyy="2.4" izz="2.4" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="pressure_shell">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/pressure_shell.stl" />
+      </geometry>
+      <material name="pressure_shell_color">
+        <color rgba="0.9600 0.7200 0.0800 1.0000" />
+      </material>
+    </visual>
+    <visual name="endcap_neg_414">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/endcap_neg_414.stl" />
+      </geometry>
+      <material name="endcap_neg_414_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <visual name="endcap_414">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/endcap_414.stl" />
+      </geometry>
+      <material name="endcap_414_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <visual name="nose_fairing">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/nose_fairing.stl" />
+      </geometry>
+      <material name="nose_fairing_color">
+        <color rgba="0.9600 0.7200 0.0800 1.0000" />
+      </material>
+    </visual>
+    <visual name="tail_fairing">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/tail_fairing.stl" />
+      </geometry>
+      <material name="tail_fairing_color">
+        <color rgba="0.9600 0.7200 0.0800 1.0000" />
+      </material>
+    </visual>
+    <visual name="service_band_neg_400">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/service_band_neg_400.stl" />
+      </geometry>
+      <material name="service_band_neg_400_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="service_band_400">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/service_band_400.stl" />
+      </geometry>
+      <material name="service_band_400_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="battery">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/battery.stl" />
+      </geometry>
+      <material name="battery_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="electronics_tray">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/electronics_tray.stl" />
+      </geometry>
+      <material name="electronics_tray_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <visual name="jetson">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/jetson.stl" />
+      </geometry>
+      <material name="jetson_color">
+        <color rgba="0.1500 0.4500 0.2500 1.0000" />
+      </material>
+    </visual>
+    <visual name="autopilot">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/autopilot.stl" />
+      </geometry>
+      <material name="autopilot_color">
+        <color rgba="0.1500 0.4500 0.2500 1.0000" />
+      </material>
+    </visual>
+    <visual name="camera_window">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/camera_window.stl" />
+      </geometry>
+      <material name="camera_window_color">
+        <color rgba="0.0400 0.0600 0.0800 1.0000" />
+      </material>
+    </visual>
+    <visual name="sonar_window">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/sonar_window.stl" />
+      </geometry>
+      <material name="sonar_window_color">
+        <color rgba="0.0400 0.0600 0.0800 1.0000" />
+      </material>
+    </visual>
+    <visual name="upper_rudder_bearing">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/upper_rudder_bearing.stl" />
+      </geometry>
+      <material name="upper_rudder_bearing_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <visual name="port_elevator_bearing">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/port_elevator_bearing.stl" />
+      </geometry>
+      <material name="port_elevator_bearing_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <visual name="lower_rudder_bearing">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/lower_rudder_bearing.stl" />
+      </geometry>
+      <material name="lower_rudder_bearing_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <visual name="starboard_elevator_bearing">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/starboard_elevator_bearing.stl" />
+      </geometry>
+      <material name="starboard_elevator_bearing_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <collision name="base_link_collision_0">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/base_link_collision_0.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_rudder">
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="upper_rudder">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/upper_rudder.stl" />
+      </geometry>
+      <material name="upper_rudder_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="upper_rudder_shaft">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/upper_rudder_shaft.stl" />
+      </geometry>
+      <material name="upper_rudder_shaft_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <collision name="upper_rudder_collision_0">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/upper_rudder_collision_0.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="upper_rudder_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="upper_rudder" />
+    <origin xyz="-0.465 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.436332" upper="0.436332" effort="2" velocity="2" />
+  </joint>
+  <link name="port_elevator">
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="port_elevator">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/port_elevator.stl" />
+      </geometry>
+      <material name="port_elevator_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="port_elevator_shaft">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/port_elevator_shaft.stl" />
+      </geometry>
+      <material name="port_elevator_shaft_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <collision name="port_elevator_collision_0">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/port_elevator_collision_0.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="port_elevator_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="port_elevator" />
+    <origin xyz="-0.465 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.436332" upper="0.436332" effort="2" velocity="2" />
+  </joint>
+  <link name="lower_rudder">
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="lower_rudder">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/lower_rudder.stl" />
+      </geometry>
+      <material name="lower_rudder_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="lower_rudder_shaft">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/lower_rudder_shaft.stl" />
+      </geometry>
+      <material name="lower_rudder_shaft_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <collision name="lower_rudder_collision_0">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/lower_rudder_collision_0.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lower_rudder_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="lower_rudder" />
+    <origin xyz="-0.465 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.436332" upper="0.436332" effort="2" velocity="2" />
+  </joint>
+  <link name="starboard_elevator">
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="starboard_elevator">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/starboard_elevator.stl" />
+      </geometry>
+      <material name="starboard_elevator_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="starboard_elevator_shaft">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/starboard_elevator_shaft.stl" />
+      </geometry>
+      <material name="starboard_elevator_shaft_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <collision name="starboard_elevator_collision_0">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/starboard_elevator_collision_0.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="starboard_elevator_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="starboard_elevator" />
+    <origin xyz="-0.465 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.436332" upper="0.436332" effort="2" velocity="2" />
+  </joint>
+  <link name="propeller">
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual name="propeller_hub">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/propeller_hub.stl" />
+      </geometry>
+      <material name="propeller_hub_color">
+        <color rgba="0.6500 0.6900 0.7200 1.0000" />
+      </material>
+    </visual>
+    <visual name="blade_0">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/blade_0.stl" />
+      </geometry>
+      <material name="blade_0_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="blade_1">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/blade_1.stl" />
+      </geometry>
+      <material name="blade_1_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <visual name="blade_2">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/blade_2.stl" />
+      </geometry>
+      <material name="blade_2_color">
+        <color rgba="0.1900 0.2400 0.2800 1.0000" />
+      </material>
+    </visual>
+    <collision name="propeller_collision_0">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/propeller_collision_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="propeller_collision_1">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/propeller_collision_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="propeller_collision_2">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/propeller_collision_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="propeller_collision_3">
+      <geometry>
+        <mesh filename="package://model1_description/meshes/propeller_collision_3.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="propeller_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="propeller" />
+    <origin xyz="-0.6 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit effort="0.5" velocity="100" />
+  </joint>
+  <link name="camera_link" />
+  <joint name="camera_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="camera_link" />
+    <origin xyz="0.573 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="camera_optical_frame" />
+  <joint name="camera_optical_frame_joint" type="fixed">
+    <parent link="camera_link" />
+    <child link="camera_optical_frame" />
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 -1.57079632679" />
+  </joint>
+  <link name="sonar_link" />
+  <joint name="sonar_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="sonar_link" />
+    <origin xyz="0.540 0 -0.038" rpy="0 0 0" />
+  </joint>
+  <link name="imu_link" />
+  <joint name="imu_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_link" />
+    <origin xyz="0.220 0 -0.010" rpy="0 0 0" />
+  </joint>
+  <link name="pressure_link" />
+  <joint name="pressure_link_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="pressure_link" />
+    <origin xyz="0 0 -0.090" rpy="0 0 0" />
+  </joint>
+</robot>

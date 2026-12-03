@@ -1,0 +1,10 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    fin_position_controller:
+      type: forward_command_controller/ForwardCommandController
+
+fin_position_controller:
+  ros__parameters:
+    joints: [upper_rudder_joint, lower_rudder_joint, port_elevator_joint, starboard_elevator_joint]
+    interface_name: position

@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="model1_v3_remus">
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://model1_description/meshes/base_link.stl" />
+      </geometry>
+      <material name="base_link_color">
+        <color rgba="0.96 0.72 0.08 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="22" />
+      <inertia ixx=".09" iyy="2.4" izz="2.4" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="upper_rudder">
+    <visual>
+      <geometry>
+        <mesh filename="package://model1_description/meshes/upper_rudder.stl" />
+      </geometry>
+      <material name="upper_rudder_color">
+        <color rgba="0.19 0.24 0.28 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="upper_rudder_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="upper_rudder" />
+    <origin xyz="-0.465 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.436332" upper="0.436332" effort="2" velocity="2" />
+  </joint>
+  <link name="port_elevator">
+    <visual>
+      <geometry>
+        <mesh filename="package://model1_description/meshes/port_elevator.stl" />
+      </geometry>
+      <material name="port_elevator_color">
+        <color rgba="0.19 0.24 0.28 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="port_elevator_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="port_elevator" />
+    <origin xyz="-0.465 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.436332" upper="0.436332" effort="2" velocity="2" />
+  </joint>
+  <link name="lower_rudder">
+    <visual>
+      <geometry>
+        <mesh filename="package://model1_description/meshes/lower_rudder.stl" />
+      </geometry>
+      <material name="lower_rudder_color">
+        <color rgba="0.19 0.24 0.28 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="lower_rudder_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="lower_rudder" />
+    <origin xyz="-0.465 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.436332" upper="0.436332" effort="2" velocity="2" />
+  </joint>
+  <link name="starboard_elevator">
+    <visual>
+      <geometry>
+        <mesh filename="package://model1_description/meshes/starboard_elevator.stl" />
+      </geometry>
+      <material name="starboard_elevator_color">
+        <color rgba="0.19 0.24 0.28 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="starboard_elevator_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="starboard_elevator" />
+    <origin xyz="-0.465 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.436332" upper="0.436332" effort="2" velocity="2" />
+  </joint>
+  <link name="propeller">
+    <visual>
+      <geometry>
+        <mesh filename="package://model1_description/meshes/propeller.stl" />
+      </geometry>
+      <material name="propeller_color">
+        <color rgba="0.19 0.24 0.28 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.15" />
+      <inertia ixx=".0003" iyy=".0003" izz=".0003" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="propeller_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="propeller" />
+    <origin xyz="-0.6 0.0 0.0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+  </joint>
+</robot>
